@@ -19,7 +19,7 @@ import {
 import LogoImg from "./Logo.jpg";
 
 /* ------------------------------------------------------------------ */
-/*  CONFIG — edite aqui                                               */
+/*  CONFIG — edite aqui                                              */
 /* ------------------------------------------------------------------ */
 
 const SALON_NAME = "Studio Fraga Cardoso";
