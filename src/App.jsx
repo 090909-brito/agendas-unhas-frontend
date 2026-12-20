@@ -390,14 +390,18 @@ export default function App() {
     const duration = bookingService.duration;
     const endTime = selectedTime + duration;
 
-    let finalProf = selectedProf;
-    if (selectedProf === "none") {
-      // escolhe automaticamente a primeira profissional livre nesse horário
-      finalProf =
-        professionals.find((p) =>
-          isRangeFree(p.id, selectedDate, selectedTime, endTime)
-        )?.id || professionals[0].id;
-    }
+      const eligibleProfs = professionals.filter(
+    (p) => !bookingService.professionals || bookingService.professionals.includes(p.id)
+  );
+
+  let finalProf = selectedProf;
+  if (selectedProf === "none") {
+    // escolhe a primeira profissional livre, só entre as que fazem o serviço
+    finalProf =
+      eligibleProfs.find((p) =>
+        isRangeFree(p.id, selectedDate, selectedTime, endTime)
+      )?.id || eligibleProfs[0]?.id;
+  }
 
     // checagem local de conflito (a checagem que realmente decide fica no backend,
     // isso aqui só evita mostrar o formulário pra um horário obviamente ocupado)
