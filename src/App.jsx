@@ -37,6 +37,7 @@ const DAYS_AHEAD = 365; // quantos dias aparecem no carrossel de datas
 const FALLBACK_PROFESSIONALS = [
   { id: "carol", name: "Carol", initials: "CA" },
   { id: "suelen", name: "Suelen", initials: "SU" },
+  { id: "giovana", name: "Giovana", initials: "GI" },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -52,6 +53,7 @@ const CATEGORIES = [
   { id: "manutencao", label: "Retirada / Manutenção" },
   { id: "sobrancelha", label: "Sobrancelha / Buço" },
   { id: "cilios", label: "Cílios" },
+  { id: "cabelo", label: "Cabelo" },
 ];
 
 // duration em minutos — usado só como reserva enquanto a API não responde;
