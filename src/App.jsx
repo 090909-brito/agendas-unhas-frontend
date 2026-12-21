@@ -1280,7 +1280,9 @@ export default function App() {
                     </div>
                     <div className="prof-label">Sem preferência</div>
                   </div>
-                  {professionals.map((p) => (
+                  {professionals
+                    .filter((p) => (bookingService?.professionals || ["carol", "suelen"]).includes(p.id))
+                    .map((p) =>(
                     <div
                       key={p.id}
                       className={`prof-card ${selectedProf === p.id ? "active" : ""}`}
