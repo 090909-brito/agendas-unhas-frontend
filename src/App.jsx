@@ -1156,7 +1156,7 @@ export default function App() {
                         <Clock size={12} /> {formatDuration(s.duration)}
                       </div>
                     </div>
-                    <div className="service-price">{formatPrice(s.price)}</div>
+                    <div className="service-price">{s.priceFrom ? "a partir de " : ""}{formatPrice(s.price)}</div>
                     <button className="btn-agendar" onClick={() => openBooking(s)}>
                       Agendar
                     </button>
