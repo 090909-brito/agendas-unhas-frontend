@@ -1270,16 +1270,7 @@ export default function App() {
 </div>
 
                 <div className="section-label">Profissional</div>
-                <div className="prof-row">
-                  <div
-                    className={`prof-card ${selectedProf === "none" ? "active" : ""}`}
-                    onClick={() => setSelectedProf("none")}
-                  >
-                    <div className="prof-avatar none-pref">
-                      <User size={22} />
-                    </div>
-                    <div className="prof-label">Sem preferência</div>
-                  </div>
+                <div className="prof-row"> 
                   {professionals
                     .filter((p) => (bookingService?.professionals || ["carol", "suelen"]).includes(p.id))
                     .map((p) =>(
